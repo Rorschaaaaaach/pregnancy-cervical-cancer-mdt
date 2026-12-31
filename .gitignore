@@ -1,0 +1,40 @@
+# Study data and clinical records
+data/
+datas/
+datas_*/
+data_RCT/
+outputs/
+outputs_*/
+ASR_result/
+fix_data/
+*.json
+*.jsonl
+*.csv
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.zip
+*.pdf
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env/
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
+*.log
